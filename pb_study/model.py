@@ -111,7 +111,12 @@ class BundleModel:
         for signature, multiplicity in groups.items():
             compatible = self._compatible(signature)
             total = sum(count for _, count in compatible)
+            revealed = dict(signature)
+            for pid, value in revealed.items():
+                totals[pid] += multiplicity * float(value)
             for pid in self.project_ids:
+                if pid in revealed:
+                    continue
                 yes = sum(count for pattern, count in compatible if pid in pattern)
                 probability = (yes + 1.0) / (total + 2.0)
                 totals[pid] += multiplicity * probability
@@ -137,11 +142,19 @@ class BundleModel:
             prepared[signature] = (patterns, weights, len(indices))
         base = {pid: float(self._project_observed[pid]) for pid in self.project_ids}
         funded = {pid: 0 for pid in self.project_ids}
+        revealed_bits = {
+            signature: (
+                {pid for pid, value in signature if value},
+                {pid for pid, value in signature if not value},
+            )
+            for signature in prepared
+        }
         for _ in range(draws):
             totals = dict(base)
             for signature, (patterns, weights, group_size) in prepared.items():
+                revealed_yes, revealed_no = revealed_bits[signature]
                 for pattern in rng.choices(patterns, weights=weights, k=group_size):
-                    for pid in pattern:
+                    for pid in (pattern | revealed_yes) - revealed_no:
                         totals[pid] += 1
             for pid in greedy_allocation(totals, projects, budget):
                 funded[pid] += 1

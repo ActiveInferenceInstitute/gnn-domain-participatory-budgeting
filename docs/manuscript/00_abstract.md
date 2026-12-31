@@ -18,19 +18,19 @@ allocations from complete compatible observed ballot patterns with Laplace smoot
 
 **Findings.** In the primary setting (70% ballot dropout, 200 queries, eight paired replicates per
 district; 160 paired worlds), uncertainty-directed querying raises exact allocation match from
-`0.700` to `0.769` (paired difference `+0.06875`, 95% interval `[-0.005916, +0.143416]`) and
-Jaccard overlap from `0.872` to `0.898` (difference `+0.027`, interval `[-0.008, +0.061]`).
-Query yes rate is higher under uncertainty targeting (`0.170` versus `0.241`; difference `+0.071`,
-interval `[+0.023, +0.119]`). Small-group and rare-group coverage-gap differences are near zero
+`0.6875` to `0.775` (paired difference `+0.0875`, 95% interval `[+0.013744, +0.161256]`) and
+Jaccard overlap from `0.864` to `0.906` (difference `+0.042`, interval `[+0.007, +0.077]`).
+Query yes rate is higher under uncertainty targeting (`0.170` versus `0.241`; difference `+0.072`,
+interval `[+0.024, +0.120]`). Small-group and rare-group coverage-gap differences are near zero
 with intervals spanning zero, so the pilot finds no clear evidence of differential
 underrepresentation under its evaluator-defined groups.
 
 **Scope.** One city/year (Toulouse 2022), synthetic ballot dropout that is not observed election
 abstention, evaluator-defined groups from complete ballots, and no voter demographics, nonparticipant
 sampling frame or real query cost. Coverage gaps compare estimated allocations with the
-complete-ballot reference allocation, not a normative representation target. The allocation-match
-point estimate favors uncertainty targeting but the primary interval includes zero, and the
-100-query sensitivity is near null (`-0.0125`).
+complete-ballot reference allocation, not a normative representation target. The primary
+allocation-match and Jaccard intervals exclude zero, while the 100-query sensitivity is near null
+(`-0.0125`).
 
 **Outlook.** The pilot provides a sealed, rule-checkable elicitation testbed for broader ballot
 sets and alternative group definitions, without turning synthetic missingness into a claim about

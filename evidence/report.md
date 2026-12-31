@@ -10,29 +10,29 @@ Reference rule: greedy approval voting, approval total descending with `project_
 
 | Metric | Uniform | Uncertainty-directed | Difference (I - U) | 95% t CI over 20 districts | Districts + / - / tie |
 |---|---:|---:|---:|---|---|
-| `exact_match` | 0.700000 | 0.768750 | +0.068750 | [-0.005916, +0.143416] | 8 / 3 / 9 |
-| `jaccard` | 0.871560 | 0.898264 | +0.026704 | [-0.007529, +0.060937] | 8 / 3 / 9 |
-| `all_voter_coverage_gap` | 0.001138 | -0.000219 | -0.001357 | [-0.007494, +0.004780] | 7 / 4 / 9 |
-| `small_group_coverage_gap` | -0.010931 | -0.012348 | -0.001417 | [-0.011121, +0.008286] | 5 / 6 / 9 |
-| `rare_group_coverage_gap` | -0.026871 | -0.027522 | -0.000651 | [-0.022256, +0.020954] | 5 / 4 / 11 |
-| `small_query_share` | 0.160438 | 0.162375 | +0.001937 | [-0.004628, +0.008503] | 9 / 11 / 0 |
-| `rare_query_share` | 0.067156 | 0.067344 | +0.000188 | [-0.004041, +0.004416] | 11 / 8 / 1 |
-| `small_query_lift` | 0.990276 | 0.987690 | -0.002586 | [-0.046428, +0.041256] | 9 / 11 / 0 |
-| `rare_query_lift` | 0.990038 | 0.995626 | +0.005588 | [-0.073713, +0.084890] | 12 / 8 / 0 |
-| `query_yes_rate` | 0.169656 | 0.240906 | +0.071250 | [+0.023022, +0.119478] | 15 / 5 / 0 |
+| `exact_match` | 0.687500 | 0.775000 | +0.087500 | [+0.013744, +0.161256] | 8 / 2 / 10 |
+| `jaccard` | 0.864268 | 0.906337 | +0.042068 | [+0.007262, +0.076875] | 9 / 2 / 9 |
+| `all_voter_coverage_gap` | 0.000195 | 0.001531 | +0.001336 | [-0.005476, +0.008147] | 8 / 4 / 8 |
+| `small_group_coverage_gap` | -0.012498 | -0.008492 | +0.004006 | [-0.009422, +0.017435] | 6 / 6 / 8 |
+| `rare_group_coverage_gap` | -0.035564 | -0.018710 | +0.016854 | [-0.009909, +0.043617] | 7 / 3 / 10 |
+| `small_query_share` | 0.160438 | 0.162250 | +0.001813 | [-0.004825, +0.008450] | 8 / 12 / 0 |
+| `rare_query_share` | 0.067156 | 0.067406 | +0.000250 | [-0.003835, +0.004335] | 10 / 8 / 2 |
+| `small_query_lift` | 0.990276 | 0.986733 | -0.003543 | [-0.047296, +0.040209] | 8 / 12 / 0 |
+| `rare_query_lift` | 0.990038 | 0.995371 | +0.005333 | [-0.072851, +0.083518] | 12 / 8 / 0 |
+| `query_yes_rate` | 0.169656 | 0.241375 | +0.071719 | [+0.023520, +0.119918] | 15 / 5 / 0 |
 
 ## Sensitivity settings
 
 | Setting | Policy | Exact match | Jaccard | Small-group coverage gap | Rare-group coverage gap | Small query lift | Rare query lift |
 |---|---|---:|---:|---:|---:|---:|---:|
-| primary-mask0.70-budget200 | Uniform | 0.7000 | 0.8716 | -0.0109 | -0.0269 | 0.990 | 0.990 |
-| primary-mask0.70-budget200 | Uncertainty-directed | 0.7688 | 0.8983 | -0.0123 | -0.0275 | 0.988 | 0.996 |
-| sensitivity-mask0.50-budget200 | Uniform | 0.8125 | 0.9168 | -0.0141 | -0.0397 | 0.966 | 0.930 |
-| sensitivity-mask0.50-budget200 | Uncertainty-directed | 0.8625 | 0.9387 | -0.0158 | -0.0270 | 0.997 | 0.987 |
-| sensitivity-mask0.85-budget200 | Uniform | 0.6500 | 0.8488 | -0.0046 | -0.0434 | 0.977 | 0.953 |
-| sensitivity-mask0.85-budget200 | Uncertainty-directed | 0.7000 | 0.8672 | +0.0026 | -0.0231 | 1.047 | 0.981 |
-| sensitivity-mask0.70-budget100 | Uniform | 0.7125 | 0.8774 | -0.0160 | -0.0362 | 0.990 | 0.917 |
-| sensitivity-mask0.70-budget100 | Uncertainty-directed | 0.7000 | 0.8764 | -0.0162 | -0.0382 | 0.969 | 1.000 |
+| primary-mask0.70-budget200 | Uniform | 0.6875 | 0.8643 | -0.0125 | -0.0356 | 0.990 | 0.990 |
+| primary-mask0.70-budget200 | Uncertainty-directed | 0.7750 | 0.9063 | -0.0085 | -0.0187 | 0.987 | 0.995 |
+| sensitivity-mask0.50-budget200 | Uniform | 0.8000 | 0.9197 | -0.0089 | -0.0343 | 0.966 | 0.930 |
+| sensitivity-mask0.50-budget200 | Uncertainty-directed | 0.8750 | 0.9407 | -0.0156 | -0.0248 | 0.997 | 0.982 |
+| sensitivity-mask0.85-budget200 | Uniform | 0.6500 | 0.8476 | -0.0033 | -0.0363 | 0.977 | 0.953 |
+| sensitivity-mask0.85-budget200 | Uncertainty-directed | 0.7000 | 0.8679 | +0.0026 | -0.0148 | 1.040 | 0.988 |
+| sensitivity-mask0.70-budget100 | Uniform | 0.7125 | 0.8777 | -0.0163 | -0.0336 | 0.990 | 0.917 |
+| sensitivity-mask0.70-budget100 | Uncertainty-directed | 0.7000 | 0.8764 | -0.0162 | -0.0382 | 0.970 | 1.000 |
 
 ## Interpretation boundary
 

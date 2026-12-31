@@ -47,22 +47,22 @@ replies, source counts and sealed allocation receipts.
 
 ## Findings
 
-1. **Allocation agreement.** Under the primary setting, exact match was 0.7000
-   for uniform and 0.7688 for uncertainty-directed, difference +0.0688
-   (95% t interval −0.0059 to +0.1434). Jaccard difference was +0.0267
-   (−0.0075 to +0.0609). The same positive point direction appeared at 50%
-   and 85% dropout with 200 queries (+0.0500 exact match in both), while the
+1. **Allocation agreement.** Under the primary setting, exact match was 0.6875
+   for uniform and 0.7750 for uncertainty-directed, difference +0.0875
+   (95% t interval +0.0137 to +0.1613). Jaccard difference was +0.0421
+   (+0.0073 to +0.0769). The same positive point direction appeared at 50%
+   and 85% dropout with 200 queries (+0.0750 and +0.0500 exact match), while the
    100-query sensitivity was null (−0.0125, interval −0.0586 to +0.0336).
-   This is suggestive but inconclusive evidence at 200 queries and no
-   evidence that 100 queries is enough to separate the policies.
+   This supports an allocation-match benefit at 200 queries in the primary
+   setting and no evidence that 100 queries is enough to separate the policies.
 2. **Query answers.** Uncertainty-directed queries returned yes more often
-   (+0.0713; 95% interval +0.0230 to +0.1195; 15 of 20 districts positive).
+   (+0.0717; 95% interval +0.0235 to +0.1199; 15 of 20 districts positive).
    That is consistent with spending queries on projects near the funding
    decision rather than uniformly over rare and low-support projects. It is a
    descriptive query-efficiency difference, not proof of lower real query cost.
-3. **Representation.** Small-group coverage-gap difference was −0.0014
-   (−0.0111 to +0.0083) and rare-group coverage-gap difference −0.0007
-   (−0.0223 to +0.0210). Query lifts were 0.988 and 0.996 on average, with
+3. **Representation.** Small-group coverage-gap difference was +0.0040
+   (−0.0094 to +0.0174) and rare-group coverage-gap difference +0.0169
+   (−0.0099 to +0.0436). Query lifts were 0.987 and 0.995 on average, with
    intervals spanning one. There is no clear evidence that uncertainty-directed
    elicitation underrepresents these groups. Query lifts are near one because
    uniform-cell allocation of a fixed query budget naturally tracks hidden-group

@@ -21,13 +21,13 @@ and `uncertainty` cell queries at fixed budgets using a bundle-aware empirical B
 ## Findings
 
 - Primary setting (70% ballot dropout, 200 queries, 8 paired replicates across 20 districts):
-  uncertainty-directed querying raises exact allocation match from `0.700` to `0.769` (difference
-  `+0.06875`, 95% interval `[-0.005916, +0.143416]`) and query yes rate from `0.170` to `0.241`
-  (difference `+0.07125`, interval `[+0.023022, +0.119478]`).
+  uncertainty-directed querying raises exact allocation match from `0.6875` to `0.775` (difference
+  `+0.0875`, 95% interval `[+0.013744, +0.161256]`) and query yes rate from `0.170` to `0.241`
+  (difference `+0.0717`, interval `[+0.023520, +0.119918]`).
 - Small-group and rare-group coverage gaps remain small with intervals spanning zero; this pilot
   finds no clear evidence of differential underrepresentation under its evaluator-defined groups.
-- The allocation-match point estimate favors uncertainty targeting but includes zero, and the
-  100-query sensitivity is near null (`-0.0125` exact match).
+- The primary allocation-match interval excludes zero, while the 100-query sensitivity is near
+  null (`-0.0125` exact match).
 
 ## Reproduce
 

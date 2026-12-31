@@ -6,11 +6,11 @@ In all 20 Toulouse 2022 Pabulib district ballot sets, complete-ballot greedy app
 are budget-checkable and the sealed evaluator prevents unqueried hidden ballots from entering
 policy inputs. Under 70% synthetic ballot dropout and a 200-query budget, uncertainty-directed
 querying improves point estimates for exact allocation match and Jaccard overlap relative to
-uniform querying, and significantly raises the query yes rate. However, the allocation-match
-interval includes zero across the 20 district differences, and the 100-query sensitivity is
-essentially null. The honest summary is therefore conditional: targeted querying is efficient in
-query yes rate and has favorable point estimates, but this pilot does not establish a reliable
-allocation-match benefit under every masking and budget condition.
+uniform querying, and significantly raises the query yes rate. The primary allocation-match and
+Jaccard intervals exclude zero across the 20 district differences, while the 100-query sensitivity
+is essentially null. The honest summary is therefore conditional: targeted querying is efficient in
+query yes rate and improves primary-setting allocation agreement, but this pilot does not establish
+a reliable allocation-match benefit under every masking and budget condition.
 
 The coverage checks are similarly bounded. Small-group and rare-group coverage-gap differences
 are near zero with intervals spanning zero, and query lifts are near one. This pilot finds no
