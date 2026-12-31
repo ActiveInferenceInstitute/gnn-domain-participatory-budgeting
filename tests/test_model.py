@@ -38,9 +38,46 @@ class BundleModelTests(unittest.TestCase):
     def test_estimate_totals_combines_observed_and_hidden(self):
         model = BundleModel(_view())
         totals = model.estimate_totals()
-        self.assertAlmostEqual(totals[1], 3 + 4 / 6 + 4 / 5)
+        # Hidden voter 5 has project 1 revealed as yes, so it counts exactly once.
+        self.assertAlmostEqual(totals[1], 3 + 4 / 6 + 1.0)
         self.assertAlmostEqual(totals[2], 2 + 3 / 6 + 2 / 5)
         self.assertAlmostEqual(totals[3], 0 + 1 / 6 + 1 / 5)
+
+    def test_fully_revealed_hidden_voters_reproduce_exact_totals(self):
+        view = MaskedView(
+            project_ids=(1, 2, 3),
+            hidden=(False, True, True),
+            observed_ballots={0: (1,)},
+            partial={
+                1: {1: 1, 2: 0, 3: 0},
+                2: {1: 0, 2: 1, 3: 0},
+            },
+        )
+        model = BundleModel(view)
+        totals = model.estimate_totals()
+        self.assertAlmostEqual(totals[1], 2.0)
+        self.assertAlmostEqual(totals[2], 1.0)
+        self.assertAlmostEqual(totals[3], 0.0)
+
+    def test_revealed_cells_count_exactly_in_fallback_branch(self):
+        view = MaskedView(
+            project_ids=(1, 2, 3),
+            hidden=(False, True),
+            observed_ballots={0: (1, 2)},
+            partial={1: {1: 1, 2: 1, 3: 1}},
+        )
+        model = BundleModel(view)
+        # No observed ballot matches all three revealed bits; the fallback keeps
+        # (1, 2), but the revealed yes for project 3 still counts exactly.
+        totals = model.estimate_totals()
+        self.assertAlmostEqual(totals[1], 2.0)
+        self.assertAlmostEqual(totals[2], 2.0)
+        self.assertAlmostEqual(totals[3], 1.0)
+        projects = {pid: Project(pid, Decimal("10"), 0) for pid in view.project_ids}
+        probs = model.posterior_funded_probabilities(
+            projects, Decimal("30"), random.Random(1), draws=1
+        )
+        self.assertEqual(probs, {1: 1.0, 2: 1.0, 3: 1.0})
 
     def test_observing_a_cell_updates_model(self):
         model = BundleModel(_view())

@@ -4,7 +4,7 @@
     "allocation.py": "34f7a301297c3834d43040699dfc011d255f620aa99bbeca9cad57221b7014b8",
     "evaluator.py": "fe4c2645b228e27ee527ced8310a88fda9c8089226efc853b395c39cfa581a31",
     "masking.py": "2c7e46c9af47fabf9beffb76d08932a23d5a7b69491bff3f089a846fb0df3f2b",
-    "model.py": "003eb19bd924b7b400d3550a797531367a153a62cc95aabd1ea12d4c8314c65e",
+    "model.py": "d297a9410b64a433d766b9d380d48def1555dcddb33cbd1ae22d0857da0c8f2d",
     "pb_format.py": "f91b68e389d488fcd9f561d7f019e5d38ec698013ba68c0e5efe2da881d4309f",
     "policy.py": "cb9dcdad3d611dafc2699e783ed1d2f601381a98d2bf7923e33f731974e276ac",
     "study.py": "59d0ce9a2dc1e9fc7a70314c8957f450f7bac21ae77ebdd7d3af02530b20af7c"
@@ -17,12 +17,12 @@
       "sha256": "d0213af85d5606cd724cce152dc413ffb7350462a07549a64af186b2f9849d31"
     },
     "analysis.json": {
-      "bytes": 237771,
-      "sha256": "8ff94e8145aa9cba70605a6a0b91a463214cce7589919112f7fafd489d1fb03d"
+      "bytes": 237869,
+      "sha256": "55ee04610fdc451f6500b2f0449e8719874d97d2db6702997a922f7d640cbfb5"
     },
     "district-summary.csv": {
-      "bytes": 60136,
-      "sha256": "7a682e61612f5f8db8855f115a2e80e1bfbbf9a8a1be0b0a1b23001a77998d23"
+      "bytes": 60251,
+      "sha256": "0d7d64a5d56201ab4ce6df95df5fbc6afcce3892c9856f53f78557ec2fd0bcbc"
     },
     "protocol.json": {
       "bytes": 10477,
@@ -30,15 +30,15 @@
     },
     "report.md": {
       "bytes": 3236,
-      "sha256": "41b3e326a0b53ad59b443186dd8703a0c016f74a0abe146a7df3e0f9928de11c"
+      "sha256": "aaf2f2d8210dc7a2b873f63aac051376db6ce7f554d1d48d26e6b506d5aa2b82"
     },
     "sample-traces.json": {
-      "bytes": 70857,
-      "sha256": "278f4a538265c4394d47b353bf3a738906f38ec2bf38ea155cd50f89054f97fb"
+      "bytes": 70863,
+      "sha256": "d46a4aba7073feaedeae218b4de8c41cad04164346ef0cf867e37a6c322152a0"
     },
     "world-results.json": {
-      "bytes": 777167,
-      "sha256": "b2c7522c8ec35eea006c40cf51142ac1b201c92318072faa0f8a9adfc4f28657"
+      "bytes": 777066,
+      "sha256": "df863094f9bc3b8f8b96f3db4143ae650a40570a57b57e38f150ba2c865951ac"
     }
   },
   "schema": "pb-elicitation-manifest/v1"

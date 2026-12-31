@@ -15,12 +15,12 @@
       "query_yes_rate": 0.07,
       "rare_group_coverage_gap": 0.0,
       "rare_hidden_share": 0.064171123,
-      "rare_query_lift": 0.935,
-      "rare_query_share": 0.06,
+      "rare_query_lift": 1.012916667,
+      "rare_query_share": 0.065,
       "small_group_coverage_gap": 0.0,
       "small_hidden_share": 0.128342246,
-      "small_query_lift": 1.207708333,
-      "small_query_share": 0.155
+      "small_query_lift": 1.051875,
+      "small_query_share": 0.135
     },
     "policy": "uncertainty",
     "policy_seed": 2020000,
@@ -31,16 +31,16 @@
         164
       ],
       "estimated_totals": {
-        "158": 15.404666235,
-        "159": 28.541048483,
-        "160": 14.36535477,
-        "161": 20.206078189,
-        "162": 81.022159034,
-        "163": 170.881277815,
-        "164": 19.650238165,
-        "165": 28.732807158,
-        "166": 36.30779719,
-        "167": 56.601531427
+        "158": 14.564963535,
+        "159": 28.436456991,
+        "160": 14.217885909,
+        "161": 20.109295607,
+        "162": 80.859905117,
+        "163": 170.836550491,
+        "164": 19.453191512,
+        "165": 28.7467879,
+        "166": 36.215309904,
+        "167": 56.622075701
       },
       "hidden_indices": [
         0,
@@ -1679,9 +1679,9 @@
           "voter_index": 131
         },
         {
-          "project_id": 164,
+          "project_id": 158,
           "value": 0,
-          "voter_index": 171
+          "voter_index": 192
         },
         {
           "project_id": 164,
@@ -1696,12 +1696,12 @@
         {
           "project_id": 158,
           "value": 0,
-          "voter_index": 234
+          "voter_index": 237
         },
         {
           "project_id": 164,
           "value": 0,
-          "voter_index": 179
+          "voter_index": 177
         },
         {
           "project_id": 164,
@@ -1724,9 +1724,9 @@
           "voter_index": 144
         },
         {
-          "project_id": 158,
+          "project_id": 164,
           "value": 0,
-          "voter_index": 128
+          "voter_index": 123
         },
         {
           "project_id": 164,
@@ -1736,12 +1736,12 @@
         {
           "project_id": 158,
           "value": 0,
-          "voter_index": 182
+          "voter_index": 181
         },
         {
           "project_id": 164,
           "value": 0,
-          "voter_index": 137
+          "voter_index": 140
         },
         {
           "project_id": 158,
@@ -1754,18 +1754,18 @@
           "voter_index": 210
         },
         {
-          "project_id": 164,
-          "value": 0,
-          "voter_index": 99
-        },
-        {
-          "project_id": 164,
-          "value": 0,
-          "voter_index": 118
-        },
-        {
           "project_id": 158,
           "value": 0,
+          "voter_index": 114
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 115
+        },
+        {
+          "project_id": 163,
+          "value": 1,
           "voter_index": 5
         },
         {
@@ -1776,27 +1776,27 @@
         {
           "project_id": 164,
           "value": 0,
-          "voter_index": 275
+          "voter_index": 271
         },
         {
-          "project_id": 164,
+          "project_id": 158,
           "value": 0,
           "voter_index": 48
         },
         {
-          "project_id": 164,
+          "project_id": 158,
           "value": 0,
-          "voter_index": 140
+          "voter_index": 69
         },
         {
           "project_id": 164,
           "value": 0,
-          "voter_index": 56
+          "voter_index": 50
         },
         {
           "project_id": 164,
           "value": 0,
-          "voter_index": 174
+          "voter_index": 170
         },
         {
           "project_id": 164,
@@ -1804,29 +1804,29 @@
           "voter_index": 45
         },
         {
-          "project_id": 164,
+          "project_id": 158,
           "value": 0,
-          "voter_index": 26
+          "voter_index": 11
         },
         {
           "project_id": 158,
           "value": 0,
-          "voter_index": 18
-        },
-        {
-          "project_id": 160,
-          "value": 0,
-          "voter_index": 28
+          "voter_index": 215
         },
         {
           "project_id": 164,
           "value": 0,
-          "voter_index": 65
+          "voter_index": 47
         },
         {
           "project_id": 164,
           "value": 0,
-          "voter_index": 283
+          "voter_index": 61
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 279
         },
         {
           "project_id": 164,
@@ -1836,7 +1836,17 @@
         {
           "project_id": 158,
           "value": 0,
-          "voter_index": 177
+          "voter_index": 178
+        },
+        {
+          "project_id": 160,
+          "value": 0,
+          "voter_index": 262
+        },
+        {
+          "project_id": 163,
+          "value": 1,
+          "voter_index": 91
         },
         {
           "project_id": 164,
@@ -1844,29 +1854,14 @@
           "voter_index": 158
         },
         {
-          "project_id": 163,
-          "value": 1,
-          "voter_index": 154
+          "project_id": 158,
+          "value": 0,
+          "voter_index": 200
         },
         {
           "project_id": 164,
           "value": 0,
-          "voter_index": 256
-        },
-        {
-          "project_id": 164,
-          "value": 0,
-          "voter_index": 11
-        },
-        {
-          "project_id": 158,
-          "value": 0,
-          "voter_index": 225
-        },
-        {
-          "project_id": 158,
-          "value": 0,
-          "voter_index": 120
+          "voter_index": 172
         },
         {
           "project_id": 164,
@@ -1876,27 +1871,32 @@
         {
           "project_id": 158,
           "value": 0,
-          "voter_index": 124
+          "voter_index": 39
+        },
+        {
+          "project_id": 158,
+          "value": 0,
+          "voter_index": 167
+        },
+        {
+          "project_id": 158,
+          "value": 0,
+          "voter_index": 177
+        },
+        {
+          "project_id": 163,
+          "value": 0,
+          "voter_index": 284
+        },
+        {
+          "project_id": 158,
+          "value": 0,
+          "voter_index": 158
         },
         {
           "project_id": 164,
           "value": 0,
-          "voter_index": 19
-        },
-        {
-          "project_id": 164,
-          "value": 0,
-          "voter_index": 129
-        },
-        {
-          "project_id": 164,
-          "value": 0,
-          "voter_index": 180
-        },
-        {
-          "project_id": 164,
-          "value": 1,
-          "voter_index": 10
+          "voter_index": 101
         }
       ],
       "schema": "pb-elicitation-public-view/v1",
@@ -1942,16 +1942,16 @@
         164
       ],
       "estimated_totals": {
-        "158": 17.544335539,
-        "159": 30.317583692,
-        "160": 14.956836579,
-        "161": 20.886951455,
-        "162": 81.472140492,
-        "163": 171.113220721,
-        "164": 21.169598193,
-        "165": 27.910374696,
-        "166": 39.09317545,
-        "167": 57.853799182
+        "158": 17.352440022,
+        "159": 30.689401045,
+        "160": 14.518176843,
+        "161": 20.930609453,
+        "162": 81.660041373,
+        "163": 171.37311844,
+        "164": 20.949906044,
+        "165": 27.652886718,
+        "166": 39.221863155,
+        "167": 57.556982973
       },
       "hidden_indices": [
         0,
